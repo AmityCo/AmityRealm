@@ -20,13 +20,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Realm",
-            url: "https://sdk.amity.co/sdk-release/ios-frameworks/0ad3fd5a/Realm.xcframework.zip",
-            checksum: "479ec3e54a4c03b6dfd2a53d059c98165de645e6248b4589f718d5f53ca5df66"
+            url: "https://sdk.amity.co/sdk-release/realm-frameworks/10.50.0/Realm.xcframework.zip",
+            checksum: "67a140737ba2fd92e0da9b692ab6dd6b8d7ede90bd4292152e9d6d19f70b6d38"
         ),
         .binaryTarget(
             name: "RealmSwift",
-            url: "https://sdk.amity.co/sdk-release/ios-frameworks/0ad3fd5a/RealmSwift.xcframework.zip",
-            checksum: "e7b77b3878f132d4e86618d0c8ec26b9d59d411bf2f81db883939ffcffa08769"
+            url: "https://sdk.amity.co/sdk-release/realm-frameworks/10.50.0/RealmSwift.xcframework.zip",
+            checksum: "1f6c3d9580a811afbc04a3a2726327719c76d988224ddb694e7eefaf49e31b10"
         )
     ]
 )
